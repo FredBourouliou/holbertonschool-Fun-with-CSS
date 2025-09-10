@@ -1,5 +1,7 @@
 # Holberton School - Fun with CSS
 
+![Caneton](caneton.png)
+
 Ce projet explore des techniques CSS créatives et interactives sans JavaScript.
 
 ## Description
