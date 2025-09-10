@@ -1,0 +1,45 @@
+/* Container pour la liste des technologies */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 40px;
+}
+
+/* Carte individuelle pour chaque technologie */
+li {
+    background-color: #f7f7f7;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Configuration de base pour l'affichage des icônes depuis le sprite */
+.icon {
+    display: inline-block;
+    width: 286px;
+    height: 375px;
+    background-image: url('0-sprite.png');
+    background-repeat: no-repeat;
+    background-size: 860px 375px;
+}
+
+/* Position de l'icône HTML5 dans le sprite */
+.i-html {
+    background-position: 0 0;
+}
+
+/* Position de l'icône CSS3 dans le sprite */
+.i-css {
+    background-position: -287px 0;
+}
+
+/* Position de l'icône JavaScript dans le sprite */
+.i-js {
+    background-position: -574px 0;
+}

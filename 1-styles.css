@@ -1,0 +1,28 @@
+/* Style du titre */
+h2 {
+    font-family: Arial, sans-serif;
+}
+
+/* Style de base du lien */
+a {
+    position: relative;
+    color: #d13c3c;
+    text-decoration: none;
+}
+
+/* Création du soulignement animé avec un pseudo-élément */
+a::before {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0; /* Largeur initiale à 0 pour l'animation */
+    height: 3px;
+    background-color: #d13c3c;
+    transition: width 0.3s ease-in-out;
+}
+
+/* Animation du soulignement au survol */
+a:hover::before {
+    width: 100%; /* Extension à 100% de la largeur au survol */
+}

@@ -1,0 +1,94 @@
+/* Container principal du toggle */
+.toggle {
+    display: inline-block;
+    position: relative;
+}
+
+/* Checkbox cachée - l'interaction se fait via le label */
+.toggle-cb {
+    display: none;
+}
+
+/* Label cliquable qui sert de container visuel */
+.toggle-label {
+    display: block;
+    position: relative;
+    cursor: pointer;
+    width: 100px;
+    height: 50px;
+}
+
+/* Container interne pour le texte Yes/No qui glisse */
+.toggle-inner {
+    display: block;
+    width: 200%; /* Double largeur pour contenir Yes et No */
+    margin-left: -100%; /* Position initiale (No visible) */
+    transition: margin 0.3s ease-in 0s;
+}
+
+/* Styles communs pour les labels Yes et No */
+.toggle-inner::before,
+.toggle-inner::after {
+    display: block;
+    float: left;
+    width: 50%;
+    height: 50px;
+    padding: 0;
+    line-height: 50px;
+    font-size: 14px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+/* Label "Yes" - partie gauche */
+.toggle-inner::before {
+    content: "Yes";
+    padding-left: 15px;
+    background-color: #d13c3c;
+    color: #FFFFFF;
+}
+
+/* Label "No" - partie droite */
+.toggle-inner::after {
+    content: "No";
+    padding-right: 15px;
+    background-color: #ebebeb;
+    color: #999999;
+    text-align: right;
+}
+
+/* Bouton circulaire qui glisse */
+.toggle-switch {
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    background: #FFFFFF;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 50px; /* Position initiale à droite (état No) */
+    border: 2px solid #ebebeb;
+    border-radius: 50%;
+    transition: all 0.3s ease-in 0s;
+}
+
+/* État activé : glissement du texte pour afficher Yes */
+.toggle-cb:checked + .toggle-label .toggle-inner {
+    margin-left: 0;
+}
+
+/* État activé : déplacement du bouton vers la gauche */
+.toggle-cb:checked + .toggle-label .toggle-switch {
+    right: 0;
+    border-color: #d13c3c;
+}
+
+/* Bordure et masquage du débordement */
+.toggle-label {
+    overflow: hidden;
+    border: 2px solid #ebebeb;
+    border-radius: 25px;
+}
